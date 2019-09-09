@@ -1,3 +1,3 @@
 # Ideas for the Project
-* Revised MyUSI site
+* Website for Swonder's Ice Rink
 * Financial Manager
